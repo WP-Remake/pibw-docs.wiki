@@ -19,3 +19,12 @@ You can preview the template by clicking on the “Preview” link, and you shou
 
 ![image](https://github.com/WP-Remake/pibw-docs/assets/58679177/94093bea-06ae-4a1e-a8d8-542aa7274188)
 
+## Edit Default Template
+You can edit the template by clicking on the “Edit” link, and you will be redirected to the Gutenberg block editor where you can edit the template to your heart’s content. You can fully utilize the power of the drag-and-drop editor to move the blocks around to change the layout, add new blocks, customize the styles of the blocks, use dynamic tags etc.
+
+![image](https://github.com/WP-Remake/pibw-docs/assets/58679177/695245a5-757c-4566-ae03-4f18c878fcca)
+
+After making changes, you can preview it by clicking the “Preview” button at the top right corner.
+
+![image](https://github.com/WP-Remake/pibw-docs/assets/58679177/405218c5-d58f-4dce-855e-b8694b5a89cf)
+
