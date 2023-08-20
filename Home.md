@@ -28,3 +28,28 @@ After making changes, you can preview it by clicking the “Preview” button at
 
 ![image](https://github.com/WP-Remake/pibw-docs/assets/58679177/405218c5-d58f-4dce-855e-b8694b5a89cf)
 
+## See it in Action
+Now, if you go to your shop page and create a new order, you should be able to see the invoice links at the end of the totals table on the thank you page as shown below.
+
+![image](https://github.com/WP-Remake/pibw-docs/assets/58679177/22b30f5a-715a-4c06-a7e6-37e19a9c0421)
+
+Customers can also see this section in the new order email.
+
+![image](https://github.com/WP-Remake/pibw-docs/assets/58679177/6c388f99-dbf5-4970-b260-fef347b9a80c)
+
+The new order email will also have the invoice as an attachment.
+
+![image](https://github.com/WP-Remake/pibw-docs/assets/58679177/2b47bc81-6d12-4296-971c-1d39a3fb5256)
+
+You can configure these by going to the **Invoice Builder main menu** > **Settings submenu** > **Invoice / Packing Slip tab**, as we will discuss later in this documentation.
+
+
+Customers can also access their invoices via their account page as shown below.
+
+![Orders Page](https://github.com/WP-Remake/pibw-docs/assets/58679177/91532ca2-0ee2-42fe-a9ad-0be01ec5389c)
+
+
+![image](https://github.com/WP-Remake/pibw-docs/assets/58679177/efbec842-12f9-444e-93a0-15bfd228e49d)
+
+
+> By default, the invoice links will show up anywhere the totals tables are displayed like the view-order page, order email, thank-you page etc. The invoice PDF will also be attached to all the order emails like new order email, completed order email, etc. You can change these behaviour from the settings as we will discuss later in this documentation.
