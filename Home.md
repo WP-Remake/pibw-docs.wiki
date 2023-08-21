@@ -54,4 +54,8 @@ Customers can also access their invoices via their account page as shown below.
 
 > By default, the invoice links will show up anywhere the totals tables are displayed like the view-order page, order email, thank-you page etc. The invoice PDF will also be attached to all the order emails like new order email, completed order email, etc. You can change these behaviour from the settings as we will discuss later in this documentation.
 
-# More content coming soon...
+# Invoice / Packing Slip Templates
+To create new templates, you can go to the Invoice **Builder main menu** > **Add New** submenu as shown below.
+![image](https://github.com/WP-Remake/pibw-docs/assets/58679177/f358700b-bc7e-4813-824f-d92920f6bba0)
+
+You can choose a pre-built template to get started or start from scratch.
